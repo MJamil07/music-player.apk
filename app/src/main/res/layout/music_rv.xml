@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_marginTop="7sp"
+    android:background="@color/black"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="82dp"
+        android:layout_height="77dp"
+        android:src="@drawable/musics_foreground" />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_toEndOf="@+id/image"
+        android:layout_margin="3dp"
+        android:padding="5dp"
+        android:ellipsize="marquee"
+        android:paddingTop="20sp"
+        android:text="Master the Blaster Beast"
+        android:textColor="@color/white"
+        android:textSize="17sp"
+        />
+</RelativeLayout>
